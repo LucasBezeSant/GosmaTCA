@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gosma - Pagina inicial</title>
+    <link rel="icon" href="favicon.png" type="image/x-icon">
+   
+<style>
+     * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        background-color: #fe93c1;
+        overflow: hidden;
+    }
+
+    .portal {
+        position: relative;
+        width: 100vw;
+        height: 100vh;
+    }
+
+    .portal img {
+        width: 100%;
+        height: 100%;
+        display: block;
+        object-fit: fill;
+    }
+
+    .comecar {
+        position: absolute;
+        left: 36%;
+        top: 70%;
+        width: 30%;
+        height: 14%;
+        transition: transform 0.3s ease;
+    }
+
+    .comecar:hover {
+        filter: brightness(1.1);
+        transform: translateY(-10px) scale(1.05);
+    }
+
+    /* Responsividade */
+
+    /* Tablets */
+@media (max-width: 768px) {
+    .comecar {
+        left: 34%;
+        top: 70%;
+        width: 32%;
+        height: 14%;
+    }
+}
+
+/* Celulares */
+@media (max-width: 480px) {
+    .comecar {
+        left: 30%;
+        top: 70%;
+        width: 40%;
+        height: 14%;
+    }
+}
+
+/* Telas muito pequenas */
+@media (max-width: 360px) {
+    .comecar {
+        left: 28%;
+        top: 70%;
+        width: 44%;
+        height: 14%;
+    }
+}
+   
+/* TVs e telas grandes */
+@media (min-width: 1920px) {
+    .comecar {
+        left: 36%;
+        top: 70%;
+        width: 30%;
+        height: 14%;
+    }
+}
+
+    </style>
+
+</head>
+<body>
+    
+<div class="portal">
+    <img src="inicio.jpeg" alt="Pagina inicial">
+    <a href="tcc_gosma.html" class="comecar" aria-label="Começar"></a>
+</div>
+
+</body>
+</html>
